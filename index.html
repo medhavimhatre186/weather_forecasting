@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Weather App</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>🌤 AI Weather</h1>
+
+    <div class="search">
+        <input type="text" id="city" placeholder="Enter city name">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <section class="box" id="result"></section>
+    <section class="box" id="extra"></section>
+
+    <section class="box">
+        <h3>📊 Today Trend</h3>
+        <canvas id="weatherChart"></canvas>
+    </section>
+
+    <section class="box">
+        <h3>📅 5-Day Forecast</h3>
+        <canvas id="forecastChart"></canvas>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
